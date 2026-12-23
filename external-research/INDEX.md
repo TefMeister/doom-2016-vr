@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-12-12 — CHECK-IN.** Watch row re-checked: KHARVOX 1.6 (2026-12-02, menu opens after a 1 s delay); pointer in engine-research/inbox/.
+**Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty; watch check only: KHARVOX's mod unchanged since 1.6 (2026-12-02). Nothing new for our own work.
+
+_Previous: **Last `/gr` pass: 2026-12-12 — CHECK-IN.** Watch row re-checked: KHARVOX 1.6 (2026-12-02, menu opens after a 1 s delay); pointer in engine-research/inbox/._
 
 _Previous: **Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: KHARVOX moved on: v1.5 (2026-11-25); pointer in engine-research/inbox/._
 
